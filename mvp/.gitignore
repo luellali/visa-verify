@@ -1,0 +1,13 @@
+.vscode/*
+!.vscode/extensions.json
+node_modules/
+backend/app/frontend/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+.env
+.env.*
+supabase/project-ca.crt
+private_uploads/
